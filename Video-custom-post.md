@@ -1,4 +1,4 @@
-// Register Custom Post Type
+`// Register Custom Post Type
 
 function custom_post_type_videos() {
 
@@ -54,4 +54,4 @@ function custom_post_type_videos() {
 	register_post_type( 'podcast_videos', $args );
 
 }
-add_action( 'init', 'custom_post_type_videos', 0 );
+add_action( 'init', 'custom_post_type_videos', 0 );`
